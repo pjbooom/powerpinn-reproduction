@@ -1,0 +1,14 @@
+hydra-core==1.3.2
+matplotlib
+numpy==1.26.4
+omegaconf==2.3.0
+pandas
+pyDOE==0.3.8
+PyYAML
+scikit_learn
+scipy
+torch==2.1.0 #+cu118
+tqdm
+transformers
+wandb
+pykan
